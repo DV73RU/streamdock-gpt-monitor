@@ -1,0 +1,5 @@
+
+-r requirements.txt
+
+pytest==9.2.0
+pyinstaller==6.12.0

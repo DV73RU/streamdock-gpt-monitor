@@ -71,3 +71,12 @@ Usage data is retrieved through the locally installed Codex CLI. The plugin does
 ## Version
 
 Current version: 1.2.2
+
+## Third-party components
+
+This project includes components from the official
+Mirabox StreamDock Plugin SDK, licensed under the MIT License.
+
+https://github.com/MiraboxSpace/StreamDock-Plugin-SDK
+
+See licenses/StreamDock-SDK-LICENSE for details.
