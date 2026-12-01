@@ -3,7 +3,7 @@
     "Name": "GPT Usage Monitor",
     "Description": "Monitor Codex rate limits and credits",
     "Author": "Dmitriy",
-    "Version": "1.2.1",
+    "Version": "1.2.2",
     "SDKVersion": 1,
     "CodePath": "GPTMonitor.exe",
     "Icon": "images/plugin.png",
