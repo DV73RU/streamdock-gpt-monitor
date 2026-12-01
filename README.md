@@ -1,8 +1,6 @@
 # GPT Usage Monitor for Stream Dock
 
 
-# GPT Usage Monitor for Stream Dock
-
 [![Tests](https://github.com/DV73RU/streamdock-gpt-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/DV73RU/streamdock-gpt-monitor/actions)
 
 [![Release](https://img.shields.io/github/v/release/DV73RU/streamdock-gpt-monitor)](https://github.com/DV73RU/streamdock-gpt-monitor/releases/latest)
@@ -25,6 +23,32 @@ GPT Usage Monitor running on Stream Dock 293S-R.
        alt="GPT Usage Monitor on Stream Dock"
        width="800">
 </p>
+
+
+## Usage Indicator
+
+<p align="center">
+  <img src="screenshots/usage-button.webp"
+       alt="GPT Usage Indicator"
+       width="195">
+</p>
+
+| Indicator | Description |
+|-----------|-------------|
+| 5H | Remaining 5-hour usage limit |
+| 7D | Remaining weekly usage limit |
+| CR | Additional credits balance |
+| R | Available free usage resets |
+
+### Color indication
+
+- 🟢 Green — 50% or more remaining
+- 🟡 Yellow — 20–49% remaining
+- 🔴 Red — less than 20% remaining
+- 🔵 Blue — additional credits
+
+Indicator colors can be customized through
+the Property Inspector.
 
 
 ## Features
