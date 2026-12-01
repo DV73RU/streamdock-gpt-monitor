@@ -1,6 +1,31 @@
 # GPT Usage Monitor for Stream Dock
 
+
+# GPT Usage Monitor for Stream Dock
+
+[![Tests](https://github.com/DV73RU/streamdock-gpt-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/DV73RU/streamdock-gpt-monitor/actions)
+
+[![Release](https://img.shields.io/github/v/release/DV73RU/streamdock-gpt-monitor)](https://github.com/DV73RU/streamdock-gpt-monitor/releases/latest)
+
+![Downloads](https://img.shields.io/github/downloads/DV73RU/streamdock-gpt-monitor/total)
+
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+
+
 A Stream Dock plugin for monitoring ChatGPT and Codex usage limits directly on your device.
+
+## Preview
+
+GPT Usage Monitor running on Stream Dock 293S-R.
+
+<p align="center">
+  <img src="screenshots/streamdock-preview.jpg"
+       alt="GPT Usage Monitor on Stream Dock"
+       width="800">
+</p>
+
 
 ## Features
 
