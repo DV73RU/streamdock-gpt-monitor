@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GPT Usage Monitor</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>GPT Usage Monitor</h2>
+        <span class="version">v1.2.1</span>
+    </header>
+
+    <fieldset id="settings" disabled>
+
+        <section>
+            <h3>General</h3>
+
+            <div class="setting">
+                <label for="interval">
+                    Refresh interval
+                </label>
+
+                <input id="interval"
+                       type="number"
+                       min="30"
+                       max="3600"
+                       step="1"
+                       value="60">
+
+                <span>sec</span>
+            </div>
+
+            <div class="setting">
+                <label for="max_credits">
+                    Max credits
+                </label>
+
+                <input id="max_credits"
+                       type="number"
+                       min="1"
+                       max="1000000"
+                       value="1000">
+            </div>
+        </section>
+
+        <section>
+            <h3>Indicator colors</h3>
+
+            <div class="setting">
+                <label for="green">
+                    Normal (50–100%)
+                </label>
+                <input id="green"
+                       type="color"
+                       value="#40DE80">
+            </div>
+
+            <div class="setting">
+                <label for="yellow">
+                    Warning (20–49%)
+                </label>
+                <input id="yellow"
+                       type="color"
+                       value="#FFC342">
+            </div>
+
+            <div class="setting">
+                <label for="red">
+                    Critical (0–19%)
+                </label>
+                <input id="red"
+                       type="color"
+                       value="#FF4141">
+            </div>
+
+            <div class="setting">
+                <label for="blue">
+                    Credits
+                </label>
+                <input id="blue"
+                       type="color"
+                       value="#45A9FF">
+            </div>
+        </section>
+
+        <section>
+            <h3>Display</h3>
+
+            <div class="setting">
+                <label for="show_resets">
+                    Show free resets
+                </label>
+
+                <input id="show_resets"
+                       type="checkbox"
+                       checked>
+            </div>
+        </section>
+
+        <section>
+            <h3>Button action</h3>
+
+            <select id="click_action">
+                <option value="browser">
+                    Open usage dashboard
+                </option>
+
+                <option value="refresh">
+                    Refresh usage
+                </option>
+
+                <option value="none">
+                    No action
+                </option>
+            </select>
+        </section>
+
+        <button id="reset_defaults" type="button">
+            Restore defaults
+        </button>
+
+    </fieldset>
+
+    <div id="status">Connecting...</div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+
+{
+    "Name": "GPT Usage Monitor",
+    "Description": "Monitor Codex rate limits and credits",
+    "Author": "Dmitriy",
+    "Version": "1.2.1",
+    "SDKVersion": 1,
+    "CodePath": "GPTMonitor.exe",
+    "Icon": "images/plugin.png",
+    "Category": "GPT Monitor",
+    "CategoryIcon": "images/plugin.png",
+    "Actions": [
+        {
+            "UUID": "com.gpt.streamdock.monitor.gpt_monitor",
+            "Name": "GPT Usage",
+            "Icon": "images/action.png",
+            "Tooltip": "Codex rate limits and credits",
+            "PropertyInspectorPath": "propertyInspector/index.html",
+            "Controllers": [
+                "Keypad"
+            ],
+            "States": [
+                {
+                    "Image": "images/default.png",
+                    "TitleAlignment": "middle",
+                    "FontSize": "12"
+                }
+            ]
+        }
+    ],
+    "OS": [
+        {
+            "Platform": "windows",
+            "MinimumVersion": "10"
+        }
+    ],
+    "Software": {
+        "MinimumVersion": "1.0"
+    }
+}

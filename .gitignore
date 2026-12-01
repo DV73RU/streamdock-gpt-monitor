@@ -1,0 +1,45 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyCharm
+.idea/
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Logs
+logs/
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+auth.json
+credentials.json
+
+# SDK local checkout
+sdk/
+
+# Local backups
+backup-*/
+
+# Generated previews
+preview*.png
+
+# Windows
+Thumbs.db
+Desktop.ini
