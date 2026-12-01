@@ -129,3 +129,23 @@ Mirabox StreamDock Plugin SDK, licensed under the MIT License.
 https://github.com/MiraboxSpace/StreamDock-Plugin-SDK
 
 See licenses/StreamDock-SDK-LICENSE for details.
+
+
+## License
+
+This project's original source code is licensed
+under the MIT License.
+
+Copyright (c) 2026 DV73RU.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party components are distributed under
+their respective licenses.
+
+The StreamDock Plugin SDK is licensed under
+the MIT License.
+
+Copyright (c) 2024 MiraboxSpace.
+
+See [third-party licenses](licenses/).
