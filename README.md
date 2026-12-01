@@ -130,6 +130,10 @@ https://github.com/MiraboxSpace/StreamDock-Plugin-SDK
 
 See licenses/StreamDock-SDK-LICENSE for details.
 
+## Download
+
+[![Download latest release](https://img.shields.io/badge/Download-Latest%20Release-brightgreen?style=for-the-badge&logo=github)](https://github.com/DV73RU/streamdock-gpt-monitor/releases/latest)
+
 
 ## License
 
