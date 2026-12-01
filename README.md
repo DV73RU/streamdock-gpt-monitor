@@ -136,7 +136,7 @@ See licenses/StreamDock-SDK-LICENSE for details.
 This project's original source code is licensed
 under the MIT License.
 
-Copyright (c) 2026 DV73RU.
+Copyright (c) 2026 Barsukov D.I..
 
 See the [LICENSE](LICENSE) file for details.
 
